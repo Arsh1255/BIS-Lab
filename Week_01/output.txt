@@ -1,0 +1,14 @@
+USN: 1BM24CS005
+Genetic Algorithm
+Maximize f(x) = x * (31 - x), x in {0, ..., 31}
+Population=40, crossover=0.8, mutation/bit=0.02
+Seed=42
+Generation  0: best fitness = 240
+Generation 10: best fitness = 240
+Generation 20: best fitness = 240
+Generation 30: best fitness = 240
+Generation 40: best fitness = 240
+Generation 50: best fitness = 240
+Generation 60: best fitness = 240
+Best chromosome: 01111
+Best x: 15; maximum fitness: 240
