@@ -1,0 +1,13 @@
+USN: 1BM24CS005
+Particle Swarm Optimization
+Minimize f(x, y) = x^2 + y^2 in [-5, 5]^2
+Particles=40, inertia=0.7, c1=1.5, c2=1.5
+Seed=42
+Iteration   0: best fitness = 1.7462124823e+00
+Iteration  20: best fitness = 8.6945442889e-05
+Iteration  40: best fitness = 4.3609657527e-07
+Iteration  60: best fitness = 1.6601730999e-08
+Iteration  80: best fitness = 7.9752286511e-12
+Iteration 100: best fitness = 1.6231761520e-13
+Best position: -0.0000001174, 0.0000003854
+Minimum fitness: 1.6231761520e-13
