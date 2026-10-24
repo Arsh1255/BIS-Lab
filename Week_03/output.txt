@@ -1,0 +1,12 @@
+USN: 1BM24CS005
+Ant Colony Optimization for TSP
+Cities: [(0, 0), (2, 0), (2, 2), (0, 2), (1, 1)]
+Ants=25, alpha=1.0, beta=3.0, rho=0.5
+Seed=42
+Iteration  1: best length = 8.828427
+Iteration 20: best length = 8.828427
+Iteration 40: best length = 8.828427
+Iteration 60: best length = 8.828427
+Iteration 80: best length = 8.828427
+Best closed tour: 4 -> 0 -> 1 -> 2 -> 3 -> 4
+Tour length: 8.828427
