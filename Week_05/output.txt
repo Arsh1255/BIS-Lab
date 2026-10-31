@@ -1,0 +1,13 @@
+USN: 1BM24CS005
+Grey Wolf Optimizer
+Minimize f(x, y) = x^2 + y^2 in [-5, 5]^2
+Wolves=30, iterations=100, a decreases from 2 to 0
+Seed=42
+Iteration   0: best fitness = 1.7462124823e+00
+Iteration  20: best fitness = 8.9933115577e-15
+Iteration  40: best fitness = 1.7189544079e-31
+Iteration  60: best fitness = 6.9033940698e-50
+Iteration  80: best fitness = 1.0733578020e-53
+Iteration 100: best fitness = 1.8328384132e-54
+Best position: -0.0000000000, -0.0000000000
+Minimum fitness: 1.8328384132e-54
