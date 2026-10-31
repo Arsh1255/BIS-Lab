@@ -1,0 +1,13 @@
+USN: 1BM24CS005
+Cuckoo Search
+Minimize f(x, y) = x^2 + y^2 in [-5, 5]^2
+Nests=30, discovery=0.25, Levy beta=1.5, scale=0.05
+Seed=42
+Iteration   0: best fitness = 1.7462124823e+00
+Iteration  40: best fitness = 1.4657865389e-05
+Iteration  80: best fitness = 1.2263800835e-05
+Iteration 120: best fitness = 6.9186671816e-06
+Iteration 160: best fitness = 6.9186671816e-06
+Iteration 200: best fitness = 2.3166030427e-06
+Best position: -0.00127186, 0.00083605
+Minimum fitness: 2.3166030427e-06
