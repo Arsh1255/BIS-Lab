@@ -1,0 +1,15 @@
+USN: 1BM24CS005
+Gene Expression Algorithm
+Minimize f(x, y) = x^2 + y^2 in [-5, 5]^2
+Population=60, genes=2, bases/gene=6
+Crossover=0.8, mutation/base=0.03, seed=42
+Generation   0: best fitness = 9.8875754553e-02
+Generation  20: best fitness = 1.3417595835e-04
+Generation  40: best fitness = 1.2224920650e-04
+Generation  60: best fitness = 2.9816879634e-06
+Generation  80: best fitness = 2.9816879634e-06
+Generation 100: best fitness = 2.9816879634e-06
+Generation 120: best fitness = 2.9816879634e-06
+Best chromosome: GAAAAA GAAAAA
+Expressed position: 0.00122100, 0.00122100
+Minimum fitness: 2.9816879634e-06
