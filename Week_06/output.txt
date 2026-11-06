@@ -1,0 +1,14 @@
+USN: 1BM24CS005
+Parallel Cellular Algorithm
+Minimize f(x, y) = x^2 + y^2 in [-5, 5]^2
+Grid=6x6, workers=4, synchronous updates
+Neighborhood: self, north, south, east, west; wraparound
+Seed=42
+Iteration   0: best fitness = 1.7462124823e+00
+Iteration  20: best fitness = 1.3763603050e-04
+Iteration  40: best fitness = 1.3763603050e-04
+Iteration  60: best fitness = 1.0646538366e-04
+Iteration  80: best fitness = 3.3537278924e-06
+Iteration 100: best fitness = 1.7231817123e-07
+Best position: -0.00015762, 0.00038402
+Minimum fitness: 1.7231817123e-07
